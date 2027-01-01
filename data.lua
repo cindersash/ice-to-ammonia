@@ -17,7 +17,7 @@ local ice_to_ammonia_recipe = {
   results = {
     { type = "fluid", name = "ammonia", amount = 50 },
   },
-  category = "chemistry-or-cryogenics",
+  categories = { "chemistry", "cryogenics" },
   enabled = false,
   allow_productivity = true,
   subgroup = "fluid-recipes",
